@@ -1,0 +1,12 @@
+{
+  "name": "my-first-ai-app",
+  "version": "1.0.0",
+  "description": "Простое консольное приложение-заметки (Todo list) на Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["todo", "notes", "nodejs", "cli"],
+  "author": "",
+  "license": "MIT"
+}
